@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Media</title>
+ <body>
+<h1>Darsal 26</h1>
+</body>
+</html>
+<img src="foto2.jpg"<
+<img src="foto3.jpg">
+<img src="foto4.jpg">
+public class HelloWorld {
+    public static void main(String[] args) {
+        System.out.println("Hello World!");
+    }
+}
+using System;
+class Program {
+    static void Main() {
+        Console.WriteLine("Hello World!");
+    }
+}
